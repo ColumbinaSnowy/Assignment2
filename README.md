@@ -23,4 +23,4 @@ python3 test_all.py          # random tests
 
 ## Citations
 - Problem statements: Codility Lessons 6, 14 and 15 (links above).
-- AI assistance: Claude (Anthropic), used to help write and test the solutions. Conversation: <ADD LINK>
+- AI assistance: Claude (Anthropic), used to help write and test the solutions. Conversation: https://claude.ai/share/8525361d-1ec3-4d35-a668-32b7deea7477
